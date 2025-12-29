@@ -1,0 +1,16 @@
+{
+  "name": "Empera Token List",
+  "logoURI": "https://i.postimg.cc/DzD4Wyfd/empr-coin-logo.png",
+  "keywords": ["EMPR", "Empera", "Token"],
+  "timestamp": "2025-12-29T00:00:00+00:00",
+  "tokens": [
+    {
+      "chainId": 56,
+      "address": "0x19707D4112a7232F40813df96C9D3f4951640929",
+      "name": "Empera Token",
+      "symbol": "EMPR",
+      "decimals": 18,
+      "logoURI": "https://i.postimg.cc/DzD4Wyfd/empr-coin-logo.png"
+    }
+  ]
+}
